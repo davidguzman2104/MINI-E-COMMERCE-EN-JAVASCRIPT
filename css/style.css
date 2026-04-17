@@ -1,0 +1,39 @@
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+.container {
+  flex: 1;
+}
+
+.logo-contenedor {
+  text-align: left;
+  margin-bottom: 15px;
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  background-color: #212529;
+  color: white;
+  margin-top: 30px;
+}
+.img-producto {
+  height: 250px;        /* altura fija de todas las cards */
+  width: 100%;
+  object-fit: contain;  /* muestra la imagen completa */
+  background-color: #f8f9fa; /* relleno de espacio */
+  padding: 10px;
+}
+
+/* Opcional: mejora visual */
+.card {
+  border-radius: 12px;
+  overflow: hidden;
+}
